@@ -1,0 +1,10 @@
+# Nmap 7.991 scan initiated Sat Dec 19 09:49:15 2026 as: /usr/lib/nmap/nmap --privileged -p 23 --script banner -oN scans/telnet-banner.txt 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.0013s latency).
+
+PORT   STATE SERVICE
+23/tcp open  telnet
+|_banner: \xFF\xFD\x18\xFF\xFD \xFF\xFD#\xFF\xFD'
+MAC Address: 08:00:27:A9:D2:7B (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Sat Dec 19 09:49:16 2026 -- 1 IP address (1 host up) scanned in 0.70 seconds

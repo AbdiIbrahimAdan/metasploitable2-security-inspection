@@ -1,0 +1,11 @@
+# Nmap 7.991 scan initiated Sat Dec 19 09:48:57 2026 as: /usr/lib/nmap/nmap --privileged -p 23 --script telnet-encryption -oN scans/telnet-encryption.txt 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.0018s latency).
+
+PORT   STATE SERVICE
+23/tcp open  telnet
+| telnet-encryption: 
+|_  Telnet server does not support encryption
+MAC Address: 08:00:27:A9:D2:7B (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Sat Dec 19 09:48:58 2026 -- 1 IP address (1 host up) scanned in 0.69 seconds
