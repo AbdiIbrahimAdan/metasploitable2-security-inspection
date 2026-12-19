@@ -1,0 +1,12 @@
+# Nmap 7.991 scan initiated Wed Dec 16 03:53:59 2026 as: /usr/lib/nmap/nmap --privileged -p22 --script ssh-hostkey -oN ssh-hostkey.txt 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.0025s latency).
+
+PORT   STATE SERVICE
+22/tcp open  ssh
+| ssh-hostkey: 
+|   1024 60:0f:cf:e1:c0:5f:6a:74:d6:90:24:fa:c4:d5:6c:cd (DSA)
+|_  2048 56:56:24:0f:21:1d:de:a7:2b:ae:61:b1:24:3d:e8:f3 (RSA)
+MAC Address: 08:00:27:A9:D2:7B (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Wed Dec 16 03:54:02 2026 -- 1 IP address (1 host up) scanned in 3.15 seconds
