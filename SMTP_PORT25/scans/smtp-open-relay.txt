@@ -1,0 +1,10 @@
+# Nmap 7.991 scan initiated Mon Dec 21 09:58:51 2026 as: /usr/lib/nmap/nmap --privileged -p 25 --script smtp-open-relay -oN scans/smtp-open-relay.txt 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.0019s latency).
+
+PORT   STATE SERVICE
+25/tcp open  smtp
+|_smtp-open-relay: Server doesn't seem to be an open relay, all tests failed
+MAC Address: 08:00:27:A9:D2:7B (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Mon Dec 21 09:59:10 2026 -- 1 IP address (1 host up) scanned in 19.15 seconds

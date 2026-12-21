@@ -1,0 +1,9 @@
+# Nmap 7.991 scan initiated Mon Dec 21 09:55:16 2026 as: /usr/lib/nmap/nmap --privileged -p 25 --script smtp-ntlm-info -oN scans/smtp-ntlm.txt 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.0026s latency).
+
+PORT   STATE SERVICE
+25/tcp open  smtp
+MAC Address: 08:00:27:A9:D2:7B (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Mon Dec 21 09:55:17 2026 -- 1 IP address (1 host up) scanned in 0.85 seconds
