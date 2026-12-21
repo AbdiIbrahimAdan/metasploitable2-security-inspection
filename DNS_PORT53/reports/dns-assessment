@@ -1,0 +1,62 @@
+# Finding 05 — Outdated DNS Service and Recursion Enabled
+
+**Target:** 192.168.56.102  
+**Port:** TCP/UDP 53  
+**Service:** ISC BIND 9.4.2  
+**Severity:** Medium (provisional; configuration validation required)
+
+## Description
+
+The target system exposes a DNS service running ISC BIND 9.4.2.
+
+Nmap identified the software version and reported that DNS recursion appears to be enabled on UDP port 53.
+
+## Testing Methodology
+
+1. DNS service and version detection.
+2. DNS NSID/version information enumeration.
+3. DNS recursion assessment.
+4. DNS service discovery.
+
+## Evidence
+
+**Service identification:**
+
+`53/tcp open domain ISC BIND 9.4.2`
+
+**Version disclosure:**
+
+`bind.version: 9.4.2`
+
+**Recursion test:**
+
+`Recursion appears to be enabled`
+
+## Potential Impact
+
+An outdated DNS implementation may contain known security weaknesses.
+
+If recursion is available to unauthorised clients, the server may be abused as an open resolver, potentially contributing to DNS amplification attacks.
+
+Version disclosure also provides information that may assist an attacker during reconnaissance.
+
+## Recommendations
+
+1. Upgrade BIND to a currently supported release.
+2. Restrict recursive queries to authorised networks and clients.
+3. Disable recursion on public authoritative DNS servers when it is unnecessary.
+4. Restrict unnecessary DNS information disclosure.
+5. Monitor DNS queries and investigate unusual traffic patterns.
+6. Review DNS access-control and zone-transfer policies.
+
+## Testing Limitations
+
+The Nmap recursion script reported that recursion appears enabled, but unrestricted recursion has not yet been confirmed.
+
+No DNS zone transfer was tested.
+
+No exploitation was performed.
+
+## Conclusion
+
+The DNS service exposes an obsolete BIND version and appears to support recursion. Further validation is required to determine whether recursion is restricted to authorised clients.
