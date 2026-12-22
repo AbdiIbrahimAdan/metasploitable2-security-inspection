@@ -1,0 +1,11 @@
+# Nmap 7.991 scan initiated Tue Dec 22 04:53:09 2026 as: /usr/lib/nmap/nmap --privileged -p 80 --script http-methods -oN scans/http-methods.txt 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.0061s latency).
+
+PORT   STATE SERVICE
+80/tcp open  http
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+MAC Address: 08:00:27:A9:D2:7B (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Tue Dec 22 04:53:11 2026 -- 1 IP address (1 host up) scanned in 1.66 seconds

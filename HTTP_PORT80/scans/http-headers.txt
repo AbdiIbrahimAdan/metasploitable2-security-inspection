@@ -1,0 +1,17 @@
+# Nmap 7.991 scan initiated Tue Dec 22 04:53:34 2026 as: /usr/lib/nmap/nmap --privileged -p 80 --script http-headers -oN scans/http-headers.txt 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.0026s latency).
+
+PORT   STATE SERVICE
+80/tcp open  http
+| http-headers: 
+|   Date: Mon, 21 Dec 2026 17:47:04 GMT
+|   Server: Apache/2.2.8 (Ubuntu) DAV/2
+|   X-Powered-By: PHP/5.2.4-2ubuntu5.10
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+MAC Address: 08:00:27:A9:D2:7B (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Tue Dec 22 04:53:35 2026 -- 1 IP address (1 host up) scanned in 1.10 seconds
