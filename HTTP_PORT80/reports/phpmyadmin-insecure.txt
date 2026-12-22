@@ -1,0 +1,67 @@
+# Finding 07 — Exposed phpMyAdmin Interface and Outdated PHP
+
+**Target:** 192.168.56.102  
+**Port:** TCP 80  
+**Application:** phpMyAdmin  
+**URL:** /phpMyAdmin/  
+**Severity:** Low to Medium (provisional)
+
+## Description
+
+The target exposes a phpMyAdmin database administration login interface through its HTTP service.
+
+The application responds with HTTP 200 OK and discloses server technology information through its response headers.
+
+The response identifies:
+- Apache 2.2.8 (Ubuntu)
+- PHP 5.2.4-2ubuntu5.10
+- phpMyAdmin login interface
+- Missing PHP mcrypt extension
+
+The application also sets a session cookie with the HttpOnly attribute.
+
+## Evidence
+
+HTTP response:
+
+HTTP/1.1 200 OK
+
+Server: Apache/2.2.8 (Ubuntu) DAV/2
+
+X-Powered-By: PHP/5.2.4-2ubuntu5.10
+
+The login page is accessible at:
+
+http://192.168.56.102/phpMyAdmin/
+
+## Potential Impact
+
+An exposed database administration interface increases the externally accessible attack surface.
+
+Outdated PHP and web server components may contain known security weaknesses.
+
+Technology disclosure can assist attackers in identifying potentially vulnerable software.
+
+The use of HTTP means session traffic is not protected by TLS encryption.
+
+## Recommendations
+
+1. Restrict phpMyAdmin access to authorised administrative networks.
+2. Upgrade PHP, Apache and phpMyAdmin to supported releases.
+3. Use HTTPS for administrative interfaces.
+4. Remove unnecessary software and diagnostic information disclosures.
+5. Configure appropriate session-cookie security attributes.
+6. Review PHP extension requirements and remove obsolete dependencies.
+7. Enforce strong authentication and access controls.
+
+## Testing Limitations
+
+The login interface was inspected without attempting authentication.
+
+No password guessing, database modification or exploitation was performed.
+
+The installed phpMyAdmin version has not yet been independently confirmed.
+
+## Conclusion
+
+The target exposes a database administration interface and discloses outdated software information. Administrative access restrictions and software upgrades are recommended.
