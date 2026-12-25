@@ -1,0 +1,9 @@
+# Nmap 7.991 scan initiated Fri Dec 25 04:46:33 2026 as: /usr/lib/nmap/nmap --privileged -p 2049 --script nfs-showmount -oN scans/nfs-showmount.txt 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.0012s latency).
+
+PORT     STATE SERVICE
+2049/tcp open  nfs
+MAC Address: 08:00:27:A9:D2:7B (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Fri Dec 25 04:46:33 2026 -- 1 IP address (1 host up) scanned in 0.67 seconds
